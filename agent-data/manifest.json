@@ -3,8 +3,8 @@
   "schema_version": 3,
   "source": {
     "path": "SPARK Report - SPARK Report.csv",
-    "bytes": 2141494,
-    "sha256": "687743e815dfc38544b677b72faed655f60e9dc28352091b8504480fee93ef6d",
+    "bytes": 2141451,
+    "sha256": "1b391a62cf66524b8a3a7f9924f99855db1a4e39c0de4d52d8e6e8192be8fd96",
     "rows": 583
   },
   "index": {
@@ -45,27 +45,27 @@
       },
       {
         "path": "agent-data/index/part-003.csv",
-        "rows": 103,
-        "bytes": 48754,
-        "sha256": "be3f6be2a48b9103fe3345a5db5bb4165dc315a618a1073555959bb451c301f7"
+        "rows": 104,
+        "bytes": 49084,
+        "sha256": "2e3a9134bb7d265d914845e00b2f909443ae2c86b3821e7ae65c00c52d73bf70"
       },
       {
         "path": "agent-data/index/part-004.csv",
         "rows": 125,
-        "bytes": 48981,
-        "sha256": "f25dfbd6518977b1b2d49e07805771ca70cd9b7980901faa7bd252b9dd4c74d0"
+        "bytes": 48832,
+        "sha256": "213847d8663e90ef7bd095e2b889f81b17fe13d53d83de90f6df35135ceb54dd"
       },
       {
         "path": "agent-data/index/part-005.csv",
-        "rows": 111,
-        "bytes": 48936,
-        "sha256": "bc41d368d3309c948ef5abd894219697544c640d251340b0f29b9c75cad606f7"
+        "rows": 112,
+        "bytes": 49025,
+        "sha256": "af9564c619f6411510925c520ef5a0646b1d27c88785b7907b781781cd4b17b4"
       },
       {
         "path": "agent-data/index/part-006.csv",
-        "rows": 23,
-        "bytes": 8470,
-        "sha256": "dc0ecd2e9e7e69ee2e2e810ca1f90c5a32c9c1fbd1833763bacc8316a4137fbe"
+        "rows": 21,
+        "bytes": 7903,
+        "sha256": "733aaad1b013f6ff4381c782e7cbe3867b4a6fa141122d0d8b2e325174cab86e"
       }
     ]
   },
@@ -84,7 +84,7 @@
       "CI Identifier Note",
       "Detail File"
     ],
-    "rows": 1010,
+    "rows": 1002,
     "files": [
       {
         "path": "agent-data/awards/part-001.csv",
@@ -106,21 +106,21 @@
       },
       {
         "path": "agent-data/awards/part-004.csv",
-        "rows": 190,
-        "bytes": 48904,
-        "sha256": "95e1a9b1b3dcd73876f5d0c8c4bea83604b21501996157b58847305345c3e0ed"
+        "rows": 191,
+        "bytes": 49066,
+        "sha256": "9cf4160294f42cd33c2051166d2c37bd743ba53f61c3846a65fcb6b9f6202875"
       },
       {
         "path": "agent-data/awards/part-005.csv",
-        "rows": 189,
-        "bytes": 49125,
-        "sha256": "00040af8b7a83f6dddd6e752c925dcce8ac35a06772b78bec313baa9a1ec351d"
+        "rows": 190,
+        "bytes": 48953,
+        "sha256": "6c77e9caa9fc9122798abc492a3a8036e1a64bffc849d40cda9f82358049f02b"
       },
       {
         "path": "agent-data/awards/part-006.csv",
-        "rows": 50,
-        "bytes": 12666,
-        "sha256": "94f635b142758af3422940330b69cbd2ca16350cbc99dd4d3451dc1469397a12"
+        "rows": 40,
+        "bytes": 10541,
+        "sha256": "d26b218a3b3db2c6fdc4e2ce214dcc7260394fbf84e417172311277d3ed017b8"
       }
     ]
   },
@@ -318,8 +318,8 @@
       {
         "path": "agent-data/details/part-026.csv",
         "rows": 15,
-        "bytes": 48212,
-        "sha256": "ad7a5cd8ec424c384adfc198f19d33dbf284c602118867b09bf218840f4f6989"
+        "bytes": 48109,
+        "sha256": "0a3f9f4289419ec534538a7255dfd9d01443c45a1075bdcf2063047bad38976b"
       },
       {
         "path": "agent-data/details/part-027.csv",
@@ -330,14 +330,14 @@
       {
         "path": "agent-data/details/part-028.csv",
         "rows": 11,
-        "bytes": 46041,
-        "sha256": "5ff8513ed5fdf90d7447958d47bd5a8fdac843f51e35522434b94060f7cf6f34"
+        "bytes": 46114,
+        "sha256": "b18abc00ffcdf73c2695849ab7a3f6d2f67cff893367d3ddc536651af1e71a9a"
       },
       {
         "path": "agent-data/details/part-029.csv",
         "rows": 14,
-        "bytes": 46495,
-        "sha256": "74ed4c49b4d12244320ea29f4c791fb996cb990c0bcb6bc7e9c91dc39790a678"
+        "bytes": 46484,
+        "sha256": "680f19b8190ad827cfab4e9222f167445d8508ad8f5947001a5fbbc8e148c87e"
       },
       {
         "path": "agent-data/details/part-030.csv",
@@ -427,7 +427,7 @@
         "path": "agent-data/details/part-044.csv",
         "rows": 8,
         "bytes": 45774,
-        "sha256": "06ca7c191fe40e9655acc33b43c5d1071f0aa17ac0d458d7057535b3ff7ec85d"
+        "sha256": "bb913a61e95b5812914f2eff5089cc01db149f0c83f13b2a85d59bf90a7c279e"
       },
       {
         "path": "agent-data/details/part-045.csv",
@@ -445,13 +445,13 @@
   },
   "quality_notes": {
     "projects_without_primary_award_tokens": 10,
-    "projects_with_related_award_identifiers": 118,
+    "projects_with_related_award_identifiers": 115,
     "projects_with_primary_ci_awards": 6,
-    "projects_with_related_ci_awards": 10,
-    "ci_award_lookup_entries": 16,
-    "ci_entries_with_extended_suffixes": 4,
-    "unparsed_primary_award_tokens": 198,
-    "unparsed_related_award_tokens": 97,
+    "projects_with_related_ci_awards": 8,
+    "ci_award_lookup_entries": 14,
+    "ci_entries_with_extended_suffixes": 2,
+    "unparsed_primary_award_tokens": 199,
+    "unparsed_related_award_tokens": 94,
     "duplicate_project_fingerprint_groups": 2
   },
   "ci_identification": {
